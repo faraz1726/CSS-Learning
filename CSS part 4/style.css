@@ -1,0 +1,121 @@
+div{
+    height: 300px;
+    width: 300px;
+    background-color: rgb(100, 200, 138,1);
+}
+
+#opacity{
+    background-color: #ffa511;
+    opacity: 1;
+}
+
+section{
+    margin-top: 100px;
+}
+div{
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    background-color: #7aa874;
+    border: 2px solid black;
+    margin: 10px auto;/*FOR ALLIGNING INTO THE CENTRE*/
+}
+
+div:nth-of-type(2n){
+    background-color: #f7db6a;
+}
+
+div:nth-of-type(3n){
+    background-color: #ebb02d;
+}
+#one{
+    transform: rotate(45deg);
+}
+#two{
+    transform:scaleY(2) ;
+}
+#three{
+    transform: translateX(-100px);
+}
+#four{
+    transform: skew(45deg);
+}
+#five{
+    transform:rotate(30deg) translateX(150px);
+}
+
+div{
+    width: 400px;
+    height: 200px;
+    background-color: #7aa874;
+    margin: 10px auto ;
+    background-image: url("image1.jpg");
+    background-size: cover;
+    color: white;
+    
+}
+
+.card{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    display: inline-block;
+    margin: 10px;
+    border-radius: 5px ;
+    box-shadow: 0 4px 8px black;
+    transition: 1s;
+}
+.desc{
+    padding: 10px;
+}
+img{
+    width: 100px;
+    border-radius: 5px;
+}
+
+.card:hover{
+    box-shadow: 0 8px 16px yellow;
+}
+
+div{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    text-align: center;
+    border: 3px solid black;
+    display: inline-block;
+    margin: 10px;
+}
+
+#static{
+    background-color: yellow;
+    position: static;
+    top: 100px;/*TOP AND LEFT HAVE NO EFFECT BECOZ */
+    left: 100px;/*POSITION IS STATIC*/
+}
+#static{
+    background-color: aqua;
+    position: static;
+    top: 100px;
+    left: 100px;
+}
+
+#relative{
+    background-color: yellow;
+    position: relative;
+    top: 100px;/*TOP AND LEFT HAVE  EFFECT */
+    left: 100px;/*these are called offset*/
+}
+#absolute{
+    background-color: yellow;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+}
+#fixed{
+    background-color: yellow;
+    position: fixed;
+    top: 100px;
+    left: 100px;/*output is overlaped */
+}
+

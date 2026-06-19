@@ -1,0 +1,126 @@
+
+h1,h3{
+    color: #b92b27;
+}
+
+/* for using id selector */
+#login{
+    background-color: white;
+}
+
+#signup{
+    background-color:#b92b27 ;
+    background-color: white;
+}
+
+/* for using class selector */
+.upvote{
+    background-color:green;
+    color: aliceblue;
+}
+
+/* this is decendent selector */
+.post a{
+    color:purple;
+    background-color: yellow;
+}
+
+/* this is multi level descender and here we can even skip the in between realtionship*/
+/* nav ul li a{
+    color: rgb(247, 101, 125);
+} */
+
+/* EXAMPLE OF DIRECT DESCENDER WITH SKIPPING EXTRA IN BETWEEN THINGS */
+nav a{
+    color: rgb(247, 101, 125);
+}
+
+/* this is sibling connector */
+.upvote + button{
+    background-color: rgb(0, 238, 255);
+}
+
+p + h3{
+    text-decoration: underline;
+}
+
+/* CHILD parent connector , here we cannot skip in b/w things , here we follow code hierarchy */
+div>input{
+    color: black;
+    background-color: darksalmon;
+}
+
+/* this is attribute selector */
+input[type="text"]{
+    color: purple;
+}
+input[type="password"]{
+    color: green;
+}
+
+input[type]{
+    background-color: ghostwhite;
+}
+/* REMEMBER THOSE PROPERTIES/THINGS WE MADE CHANGES WITH ID ATTRIBUTE (i.e. #) , WILL NOT CHANGE BY DEFINING THE SAME 
+PROPERTIES/THING  IN ANOTHER ATTRIBUTE. because of cascading and specificity*/
+
+/*PSEUDO CLASSES :- HOVER , ACTIVE , CHECKED , nth of type */
+button:hover {
+    background-color: black;
+    color: white;
+}
+h3:hover {
+    text-decoration: overline;
+}
+
+button:active{
+    background-color: pink;
+    color: black;
+}
+
+p:active{
+    font-weight: bold;
+    color: rgb(51, 8, 183);
+    
+}
+
+input[type="radio"]:checked + label{
+    color: red;
+    font-weight: bold;
+
+}
+
+div:nth-of-type(2n){
+    background-color: pink;
+}
+/*PSEUDO ELEMENTS WITH :: */
+h1::first-letter{
+    color: chartreuse;
+}
+
+p::first-line{
+    color: rgb(227, 56, 13);
+}
+
+p::selection{
+    background-color: rgb(237, 237, 89);
+}
+
+
+/* CASCADING :- if multiple properties are defined for the smae element then the property defined at the
+                last will only be considered as final .
+             :- And if multiple css files are linked in a single/same html file then the property of an 
+                element defined in the last css file will be considered. */
+/* example of cascading */
+
+
+h3{
+    background-color: black;
+    color: beige;
+}
+
+h3{
+    background-color: rgb(216, 203, 212);
+    color: rgb(72, 9, 114);
+}
+

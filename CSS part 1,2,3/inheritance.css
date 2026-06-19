@@ -1,0 +1,84 @@
+div{
+    background-color: yellow;
+}
+
+/* form{
+    background-color: red;
+} */
+
+input{
+    background-color:inherit;
+}
+
+button{
+    background-color:inherit;
+}
+
+/* IT IS IMPORTANT TO NOTE THAT HERE INPUT BOX AND BUTTON WONT TAKE THE COLOR ,
+BUTTONS AND INPUT WONT BE ABLE TO DIRECTLY INHERIT THE PROPERTIES SOO,
+YOU HAVE TO SPECIFY THE COLOR FOR THEM INDIVIDUALLY , OR BY USING INHERIT KEYWORD. */
+
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+h1{
+    color: #1b74e4;
+}
+#searchbtn{
+    background-color: black;
+    color: white;
+}
+.userbtn{
+    background-color: aqua;
+}
+
+#maintopic{
+    color: blue;
+}
+
+.papa{
+    background-color: cornflowerblue;
+    color: white;
+}
+
+*{
+    text-align: center;
+}
+
+h1,h3,h5{
+    font-family: Georgia;
+}
+
+div button {
+    background-color: purple;
+    color: azure;
+}
+
+button:hover{
+    background-color: yellow;
+    color: blue;
+}
+
+p:nth-of-type(2n+1) {
+    color: yellow;
+}
+
+h1::first-letter{
+    color: red;
+}
+
+#yes:checked + label{
+    color: darkgreen;
+}
+
+p{
+    font-family: sans-serif;
+    color: #ffa511;
+    text-align: center;
+    font-size: 500px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    text-decoration: teal double underline;
+    text-transform:uppercase;
+}
